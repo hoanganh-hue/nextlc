@@ -1,0 +1,17 @@
+aiohttp
+PyYAML
+jsonschema
+aiosqlite
+psutil
+requests
+beautifulsoup4
+lxml
+undetected-chromedriver
+hrequests
+underthesea
+XlsxWriter
+fake-useragent
+selenium
+cloudscraper
+urllib3[socks]
+openpyxl

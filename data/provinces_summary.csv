@@ -1,0 +1,4 @@
+Mã tỉnh,Tên tỉnh,Miền,Tổng số requests,Thành công,Thất bại,Tỷ lệ thành công (%),Lần thu thập cuối
+001,Hà Nội,north,10,2,8,20.0,2025-09-12T13:19:24.611149
+031,Hải Phòng,north,10,2,8,20.0,2025-09-12T13:19:34.283576
+048,Đà Nẵng,central,5,1,4,20.0,2025-09-12T13:19:45.201410

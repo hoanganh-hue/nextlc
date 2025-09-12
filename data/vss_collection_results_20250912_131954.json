@@ -1,0 +1,262 @@
+{
+  "session_info": {
+    "start_time": "2025-09-12T13:19:24.608880",
+    "total_provinces": 3,
+    "proxy_config": {
+      "host": "ip.mproxy.vn",
+      "port": 12301,
+      "username": "beba111"
+    }
+  },
+  "provinces": {
+    "001": {
+      "code": "001",
+      "name": "Hà Nội",
+      "region": "north",
+      "collection_timestamp": "2025-09-12T13:19:24.611149",
+      "requests": [
+        {
+          "url": "http://vssapp.teca.vn:8088/",
+          "status_code": 200,
+          "headers": {
+            "Date": "Fri, 12 Sep 2025 05:19:25 GMT",
+            "Server": "Apache",
+            "Cache-Control": "no-cache, private",
+            "Set-Cookie": "XSRF-TOKEN=eyJpdiI6IjZ0ZmdwOUk3TCtSQlwvOU51ZGlNbFp3PT0iLCJ2YWx1ZSI6InZUTE00MGFNMCs4SENSdnNjMlNCK2RYNFZ5YmVxQ05kanFocTNNRmFLTjhWK1VkMXlBekNUQXJZUW5LVGh4K0VPQ3NUVENadnR1ejVxdk1mWnVyTHdBPT0iLCJtYWMiOiJmY2IyZjA3Mjg0NDFkY2M1M2MwMGZkMjBmZjI0Njk0MTg1NWY1NTExMmVkY2EwZmU3MDE2ZjEzMjI1ZTVjNmU0In0%3D; expires=Fri, 12-Sep-2025 05:39:25 GMT; Max-Age=1200; path=/",
+            "Content-Length": "3614",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Connection": "close"
+          },
+          "content": "<!doctype html>\n<html lang=\"en\">\n<head>\n    <!-- Required meta tags -->\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\n    <link rel=\"shortcut icon\" href=\"http://vssapp.teca.vn:8088/images/logo_bh.png\">\n    <!-- Fonts -->\n    <link rel=\"dns-prefetch\" href=\"https://fonts.gstatic.com\">\n    <link href=\"https://fonts.googleapis.com/css?family=Raleway:300,400,600\" rel=\"stylesheet\" type=\"text/css\">\n\n    <link rel=\"stylesheet\" href=\"css/style.css\">\n\n    <link rel=\"icon\" href=\"Favicon.png\">\n    <link href=\"https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css\" rel=\"stylesheet\" integrity=\"sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN\" crossorigin=\"anonymous\">\n    <!-- Bootstrap CSS -->\n    <link href=\"http://vssapp.teca.vn:8088/bootstrap/css/bootstrap.min.css\" rel=\"stylesheet\" id=\"bootstrap-css\">\n    <script src=\"http://vssapp.teca.vn:8088/js/bootstrap.min.js\"></script>\n    <script src=\"http://vssapp.teca.vn:8088/js/jquery-3.1.1.min.js\"></script>\n    <title>Đăng nhập</title>\n</head>\n<body>\n\n\n\n<div class=\"cotainer\" style=\"overflow-x: hidden \">\n    <div class=\"row bg-primary\" style=\"justify-content:center;min-height: 80px\">\n        <a class=\"col-md-1\" href=\"/\">\n        </a>\n        <a class=\"col-md-1 col-xs-6\" href=\"/\">\n            <img src=\"/images/logo_bh.png\" class=\"img-reponsive\" style=\"height: 80px\" alt=\"Logo\">\n        </a>\n        <div class=\"col-md-10 col-xs-6\" style=\"align-items: center;min-height: 80px\">\n            <h2 style=\"color:#FFFFFF; font-size: 30px;margin: 0px 0px 0px 0px;padding: 20px\">Hệ thống quản trị Ứng dụng BHXH trên Mobile</h2>\n        </div>\n    </div>\n    <div class=\"row justify-content-center\" style=\"margin-top:100px\">\n        <div class=\"col-md-4\">\n            <div class=\"card\">\n                <div class=\"card-header\">Đăng nhập</div>\n\n                <div class=\"card-body\">\n                    <form method=\"POST\" action=\"http://vssapp.teca.vn:8088/login\" accept-charset=\"UTF-8\" class=\"login100-form validate-form\"><input name=\"_token\" type=\"hidden\" value=\"YQ7LtGGy9v5NVR73CKpyRND5xqpcpO5t88ZwNlHO\">\n                    <input type=\"hidden\" name=\"_token\" value=\"YQ7LtGGy9v5NVR73CKpyRND5xqpcpO5t88ZwNlHO\">\n                                        <div class=\"form-group row\">\n                        <label for=\"email_address\" class=\"col-md-4 col-form-label text-md-right\">Tên đăng nhập</label>\n                        <div class=\"col-md-6\">\n                            <input type=\"text\" id=\"username\" class=\"form-control\" name=\"username\" required autofocus><i style=\"position: absolute;top:10px;right:25px;\" class=\"fa fa-key\" aria-hidden=\"true\"></i>\n                        </div>\n                    </div>\n\n                    <div class=\"form-group row\">\n                        <label for=\"password\" class=\"col-md-4 col-form-label text-md-right\">Mật khẩu</label>\n                        <div class=\"col-md-6\">\n                            <input type=\"password\" id=\"password\" class=\"form-control\" name=\"password\" required>\n                        </div>\n                    </div>\n                    <div class=\"form-group row\">\n\n                    </div>\n                    <div class=\"col-md-6 offset-md-4\">\n                        <button type=\"submit\" class=\"btn btn-primary\">\n                            Đăng nhập\n                        </button>\n\n                    </div>\n                </div>\n\n\n            </div>\n            </form>\n        </div>\n    </div>\n</div>\n\n\n\n\n\n\n\n\n\n</body>\n</html>",
+          "success": true
+        },
+        {
+          "url": "http://vssapp.teca.vn:8088/api/province/001",
+          "status_code": 404,
+          "headers": {
+            "Date": "Fri, 12 Sep 2025 05:19:27 GMT",
+            "Server": "Apache",
+            "Cache-Control": "no-cache, private",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Connection": "close"
+          },
+          "content": null,
+          "success": false
+        },
+        {
+          "url": "http://vssapp.teca.vn:8088/data/province/001",
+          "status_code": 404,
+          "headers": {
+            "Date": "Fri, 12 Sep 2025 05:19:29 GMT",
+            "Server": "Apache",
+            "Cache-Control": "no-cache, private",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Connection": "close"
+          },
+          "content": null,
+          "success": false
+        },
+        {
+          "url": "http://vssapp.teca.vn:8088/info/001",
+          "status_code": 404,
+          "headers": {
+            "Date": "Fri, 12 Sep 2025 05:19:31 GMT",
+            "Server": "Apache",
+            "Cache-Control": "no-cache, private",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Connection": "close"
+          },
+          "content": null,
+          "success": false
+        },
+        {
+          "url": "http://vssapp.teca.vn:8088/search?province=001",
+          "status_code": 404,
+          "headers": {
+            "Date": "Fri, 12 Sep 2025 05:19:33 GMT",
+            "Server": "Apache",
+            "Cache-Control": "no-cache, private",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Connection": "close"
+          },
+          "content": null,
+          "success": false
+        }
+      ],
+      "summary": {
+        "total_requests": 5,
+        "successful_requests": 1,
+        "failed_requests": 4
+      }
+    },
+    "031": {
+      "code": "031",
+      "name": "Hải Phòng",
+      "region": "north",
+      "collection_timestamp": "2025-09-12T13:19:34.283576",
+      "requests": [
+        {
+          "url": "http://vssapp.teca.vn:8088/",
+          "status_code": 200,
+          "headers": {
+            "Date": "Fri, 12 Sep 2025 05:19:35 GMT",
+            "Server": "Apache",
+            "Cache-Control": "no-cache, private",
+            "Set-Cookie": "XSRF-TOKEN=eyJpdiI6InV2R25SWnJGbXgyNlRyeUg0QTlmRlE9PSIsInZhbHVlIjoiNkR3ZUF1R3lFYVBEZ3BHMkRkd05YUVFJMXQrb044TmVVaURqcFR0WDNnYk5FbFwvRGxEQVBBNFViREZwRHJMMGZza1VyQUJETDF1VzJCeWtEY1hQdGpnPT0iLCJtYWMiOiJjNThkMGJlNzA2YzRlNjQ3M2I1ZWMzNzU2MjExYTVjYThkMjU2N2UxMTUxZGM5MWQxZjlkZmMzMGIzNDhmNTc5In0%3D; expires=Fri, 12-Sep-2025 05:39:35 GMT; Max-Age=1200; path=/",
+            "Content-Length": "3614",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Connection": "close"
+          },
+          "content": "<!doctype html>\n<html lang=\"en\">\n<head>\n    <!-- Required meta tags -->\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\n    <link rel=\"shortcut icon\" href=\"http://vssapp.teca.vn:8088/images/logo_bh.png\">\n    <!-- Fonts -->\n    <link rel=\"dns-prefetch\" href=\"https://fonts.gstatic.com\">\n    <link href=\"https://fonts.googleapis.com/css?family=Raleway:300,400,600\" rel=\"stylesheet\" type=\"text/css\">\n\n    <link rel=\"stylesheet\" href=\"css/style.css\">\n\n    <link rel=\"icon\" href=\"Favicon.png\">\n    <link href=\"https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css\" rel=\"stylesheet\" integrity=\"sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN\" crossorigin=\"anonymous\">\n    <!-- Bootstrap CSS -->\n    <link href=\"http://vssapp.teca.vn:8088/bootstrap/css/bootstrap.min.css\" rel=\"stylesheet\" id=\"bootstrap-css\">\n    <script src=\"http://vssapp.teca.vn:8088/js/bootstrap.min.js\"></script>\n    <script src=\"http://vssapp.teca.vn:8088/js/jquery-3.1.1.min.js\"></script>\n    <title>Đăng nhập</title>\n</head>\n<body>\n\n\n\n<div class=\"cotainer\" style=\"overflow-x: hidden \">\n    <div class=\"row bg-primary\" style=\"justify-content:center;min-height: 80px\">\n        <a class=\"col-md-1\" href=\"/\">\n        </a>\n        <a class=\"col-md-1 col-xs-6\" href=\"/\">\n            <img src=\"/images/logo_bh.png\" class=\"img-reponsive\" style=\"height: 80px\" alt=\"Logo\">\n        </a>\n        <div class=\"col-md-10 col-xs-6\" style=\"align-items: center;min-height: 80px\">\n            <h2 style=\"color:#FFFFFF; font-size: 30px;margin: 0px 0px 0px 0px;padding: 20px\">Hệ thống quản trị Ứng dụng BHXH trên Mobile</h2>\n        </div>\n    </div>\n    <div class=\"row justify-content-center\" style=\"margin-top:100px\">\n        <div class=\"col-md-4\">\n            <div class=\"card\">\n                <div class=\"card-header\">Đăng nhập</div>\n\n                <div class=\"card-body\">\n                    <form method=\"POST\" action=\"http://vssapp.teca.vn:8088/login\" accept-charset=\"UTF-8\" class=\"login100-form validate-form\"><input name=\"_token\" type=\"hidden\" value=\"YQ7LtGGy9v5NVR73CKpyRND5xqpcpO5t88ZwNlHO\">\n                    <input type=\"hidden\" name=\"_token\" value=\"YQ7LtGGy9v5NVR73CKpyRND5xqpcpO5t88ZwNlHO\">\n                                        <div class=\"form-group row\">\n                        <label for=\"email_address\" class=\"col-md-4 col-form-label text-md-right\">Tên đăng nhập</label>\n                        <div class=\"col-md-6\">\n                            <input type=\"text\" id=\"username\" class=\"form-control\" name=\"username\" required autofocus><i style=\"position: absolute;top:10px;right:25px;\" class=\"fa fa-key\" aria-hidden=\"true\"></i>\n                        </div>\n                    </div>\n\n                    <div class=\"form-group row\">\n                        <label for=\"password\" class=\"col-md-4 col-form-label text-md-right\">Mật khẩu</label>\n                        <div class=\"col-md-6\">\n                            <input type=\"password\" id=\"password\" class=\"form-control\" name=\"password\" required>\n                        </div>\n                    </div>\n                    <div class=\"form-group row\">\n\n                    </div>\n                    <div class=\"col-md-6 offset-md-4\">\n                        <button type=\"submit\" class=\"btn btn-primary\">\n                            Đăng nhập\n                        </button>\n\n                    </div>\n                </div>\n\n\n            </div>\n            </form>\n        </div>\n    </div>\n</div>\n\n\n\n\n\n\n\n\n\n</body>\n</html>",
+          "success": true
+        },
+        {
+          "url": "http://vssapp.teca.vn:8088/api/province/031",
+          "status_code": 404,
+          "headers": {
+            "Date": "Fri, 12 Sep 2025 05:19:37 GMT",
+            "Server": "Apache",
+            "Cache-Control": "no-cache, private",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Connection": "close"
+          },
+          "content": null,
+          "success": false
+        },
+        {
+          "url": "http://vssapp.teca.vn:8088/data/province/031",
+          "status_code": 404,
+          "headers": {
+            "Date": "Fri, 12 Sep 2025 05:19:39 GMT",
+            "Server": "Apache",
+            "Cache-Control": "no-cache, private",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Connection": "close"
+          },
+          "content": null,
+          "success": false
+        },
+        {
+          "url": "http://vssapp.teca.vn:8088/info/031",
+          "status_code": 404,
+          "headers": {
+            "Date": "Fri, 12 Sep 2025 05:19:41 GMT",
+            "Server": "Apache",
+            "Cache-Control": "no-cache, private",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Connection": "close"
+          },
+          "content": null,
+          "success": false
+        },
+        {
+          "url": "http://vssapp.teca.vn:8088/search?province=031",
+          "status_code": 404,
+          "headers": {
+            "Date": "Fri, 12 Sep 2025 05:19:43 GMT",
+            "Server": "Apache",
+            "Cache-Control": "no-cache, private",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Connection": "close"
+          },
+          "content": null,
+          "success": false
+        }
+      ],
+      "summary": {
+        "total_requests": 5,
+        "successful_requests": 1,
+        "failed_requests": 4
+      }
+    },
+    "048": {
+      "code": "048",
+      "name": "Đà Nẵng",
+      "region": "central",
+      "collection_timestamp": "2025-09-12T13:19:45.201410",
+      "requests": [
+        {
+          "url": "http://vssapp.teca.vn:8088/",
+          "status_code": 200,
+          "headers": {
+            "Date": "Fri, 12 Sep 2025 05:19:46 GMT",
+            "Server": "Apache",
+            "Cache-Control": "no-cache, private",
+            "Set-Cookie": "XSRF-TOKEN=eyJpdiI6IlJUS3RsWXMrbFwvendDOEdKU09jekxBPT0iLCJ2YWx1ZSI6IjhUYWlWNUE0bU9ydmE2ZDh3a1M2dVhwRTQyVHgzY2dNNXV0UFBVZTc1RGF3dkhXS1JNOFZSRlpUZ0F5ZG52NGpLZnExcUduNHVNTFlXTVlUK1J2WDJnPT0iLCJtYWMiOiIyOTNiNTU3ZDBkZjhjMjcxNDc0ZjE2YzA0NTg5OTM5MjM1MzZhZDRjNTEzYjMyNTIwZWM1OTEwMmE2NzllOGQyIn0%3D; expires=Fri, 12-Sep-2025 05:39:46 GMT; Max-Age=1200; path=/",
+            "Content-Length": "3614",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Connection": "close"
+          },
+          "content": "<!doctype html>\n<html lang=\"en\">\n<head>\n    <!-- Required meta tags -->\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\n    <link rel=\"shortcut icon\" href=\"http://vssapp.teca.vn:8088/images/logo_bh.png\">\n    <!-- Fonts -->\n    <link rel=\"dns-prefetch\" href=\"https://fonts.gstatic.com\">\n    <link href=\"https://fonts.googleapis.com/css?family=Raleway:300,400,600\" rel=\"stylesheet\" type=\"text/css\">\n\n    <link rel=\"stylesheet\" href=\"css/style.css\">\n\n    <link rel=\"icon\" href=\"Favicon.png\">\n    <link href=\"https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css\" rel=\"stylesheet\" integrity=\"sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN\" crossorigin=\"anonymous\">\n    <!-- Bootstrap CSS -->\n    <link href=\"http://vssapp.teca.vn:8088/bootstrap/css/bootstrap.min.css\" rel=\"stylesheet\" id=\"bootstrap-css\">\n    <script src=\"http://vssapp.teca.vn:8088/js/bootstrap.min.js\"></script>\n    <script src=\"http://vssapp.teca.vn:8088/js/jquery-3.1.1.min.js\"></script>\n    <title>Đăng nhập</title>\n</head>\n<body>\n\n\n\n<div class=\"cotainer\" style=\"overflow-x: hidden \">\n    <div class=\"row bg-primary\" style=\"justify-content:center;min-height: 80px\">\n        <a class=\"col-md-1\" href=\"/\">\n        </a>\n        <a class=\"col-md-1 col-xs-6\" href=\"/\">\n            <img src=\"/images/logo_bh.png\" class=\"img-reponsive\" style=\"height: 80px\" alt=\"Logo\">\n        </a>\n        <div class=\"col-md-10 col-xs-6\" style=\"align-items: center;min-height: 80px\">\n            <h2 style=\"color:#FFFFFF; font-size: 30px;margin: 0px 0px 0px 0px;padding: 20px\">Hệ thống quản trị Ứng dụng BHXH trên Mobile</h2>\n        </div>\n    </div>\n    <div class=\"row justify-content-center\" style=\"margin-top:100px\">\n        <div class=\"col-md-4\">\n            <div class=\"card\">\n                <div class=\"card-header\">Đăng nhập</div>\n\n                <div class=\"card-body\">\n                    <form method=\"POST\" action=\"http://vssapp.teca.vn:8088/login\" accept-charset=\"UTF-8\" class=\"login100-form validate-form\"><input name=\"_token\" type=\"hidden\" value=\"YQ7LtGGy9v5NVR73CKpyRND5xqpcpO5t88ZwNlHO\">\n                    <input type=\"hidden\" name=\"_token\" value=\"YQ7LtGGy9v5NVR73CKpyRND5xqpcpO5t88ZwNlHO\">\n                                        <div class=\"form-group row\">\n                        <label for=\"email_address\" class=\"col-md-4 col-form-label text-md-right\">Tên đăng nhập</label>\n                        <div class=\"col-md-6\">\n                            <input type=\"text\" id=\"username\" class=\"form-control\" name=\"username\" required autofocus><i style=\"position: absolute;top:10px;right:25px;\" class=\"fa fa-key\" aria-hidden=\"true\"></i>\n                        </div>\n                    </div>\n\n                    <div class=\"form-group row\">\n                        <label for=\"password\" class=\"col-md-4 col-form-label text-md-right\">Mật khẩu</label>\n                        <div class=\"col-md-6\">\n                            <input type=\"password\" id=\"password\" class=\"form-control\" name=\"password\" required>\n                        </div>\n                    </div>\n                    <div class=\"form-group row\">\n\n                    </div>\n                    <div class=\"col-md-6 offset-md-4\">\n                        <button type=\"submit\" class=\"btn btn-primary\">\n                            Đăng nhập\n                        </button>\n\n                    </div>\n                </div>\n\n\n            </div>\n            </form>\n        </div>\n    </div>\n</div>\n\n\n\n\n\n\n\n\n\n</body>\n</html>",
+          "success": true
+        },
+        {
+          "url": "http://vssapp.teca.vn:8088/api/province/048",
+          "status_code": 404,
+          "headers": {
+            "Date": "Fri, 12 Sep 2025 05:19:48 GMT",
+            "Server": "Apache",
+            "Cache-Control": "no-cache, private",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Connection": "close"
+          },
+          "content": null,
+          "success": false
+        },
+        {
+          "url": "http://vssapp.teca.vn:8088/data/province/048",
+          "status_code": 404,
+          "headers": {
+            "Date": "Fri, 12 Sep 2025 05:19:50 GMT",
+            "Server": "Apache",
+            "Cache-Control": "no-cache, private",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Connection": "close"
+          },
+          "content": null,
+          "success": false
+        },
+        {
+          "url": "http://vssapp.teca.vn:8088/info/048",
+          "status_code": 404,
+          "headers": {
+            "Date": "Fri, 12 Sep 2025 05:19:51 GMT",
+            "Server": "Apache",
+            "Cache-Control": "no-cache, private",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Connection": "close"
+          },
+          "content": null,
+          "success": false
+        },
+        {
+          "url": "http://vssapp.teca.vn:8088/search?province=048",
+          "status_code": 404,
+          "headers": {
+            "Date": "Fri, 12 Sep 2025 05:19:53 GMT",
+            "Server": "Apache",
+            "Cache-Control": "no-cache, private",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Connection": "close"
+          },
+          "content": null,
+          "success": false
+        }
+      ],
+      "summary": {
+        "total_requests": 5,
+        "successful_requests": 1,
+        "failed_requests": 4
+      }
+    }
+  },
+  "summary": {
+    "end_time": "2025-09-12T13:19:54.980728",
+    "total_runtime_seconds": 30.371856,
+    "provinces_processed": 3,
+    "total_successful_requests": 3,
+    "total_failed_requests": 12,
+    "success_rate": 20.0,
+    "errors_count": 0
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "timestamp": "2025-09-12T14:01:37.607090",
+  "connectivity": {
+    "status": "success",
+    "status_code": 200,
+    "headers": {
+      "Date": "Fri, 12 Sep 2025 06:01:42 GMT",
+      "Server": "Apache",
+      "Cache-Control": "no-cache, private",
+      "Set-Cookie": "XSRF-TOKEN=eyJpdiI6ImpCTGRFXC85SUVLSEtVb1pLRExPdXZRPT0iLCJ2YWx1ZSI6IlRxMTFyQ2I3MHFpNkI4cjhmU0ppTWF4VzBzR2hTdnlTbkUrcm9PVUYwWkR6RUtzR25RQ3dYcUpqckZpRGtGMFRDR1VYbjY1d0cyWVlRWlZnalFpR3BnPT0iLCJtYWMiOiIwMjI2ZjNkMDlmOTBhM2YzMTFmMjM0MTk3ZWM0MDZhYjBjMGM2NGJmNzNkNzBlN2E3YmIyODJlZWFhZGUxNTU5In0%3D; expires=Fri, 12-Sep-2025 06:21:42 GMT; Max-Age=1200; path=/, laravel_session=eyJpdiI6IldDRWFseGRtQ3FCbHY1dFNVb1RzdEE9PSIsInZhbHVlIjoiUjJDUkFzWmhVYzZLYzhibFl1OHp4UHNEdWpYYWUyK0pLakVibkJ4UTRLaFNlOWlaNVBqNUt1c2tIWVBWQkRWM0daT3F5Nk44aVdGWmNSWVwvMFFvK2tBPT0iLCJtYWMiOiI0OGYzMWI0ZjI1NDNhN2EwZmU3OWI0ZDRiMmQxZDdlNDdmNmU0YjEyMTI0MDY4NWUzYmNlOWIwYjJkYTM1ODg0In0%3D; expires=Fri, 12-Sep-2025 06:21:42 GMT; Max-Age=1200; path=/; httponly",
+      "Content-Length": "3614",
+      "Content-Type": "text/html; charset=UTF-8",
+      "Connection": "close"
+    },
+    "cookies": {
+      "XSRF-TOKEN": "eyJpdiI6ImpCTGRFXC85SUVLSEtVb1pLRExPdXZRPT0iLCJ2YWx1ZSI6IlRxMTFyQ2I3MHFpNkI4cjhmU0ppTWF4VzBzR2hTdnlTbkUrcm9PVUYwWkR6RUtzR25RQ3dYcUpqckZpRGtGMFRDR1VYbjY1d0cyWVlRWlZnalFpR3BnPT0iLCJtYWMiOiIwMjI2ZjNkMDlmOTBhM2YzMTFmMjM0MTk3ZWM0MDZhYjBjMGM2NGJmNzNkNzBlN2E3YmIyODJlZWFhZGUxNTU5In0%3D",
+      "laravel_session": "eyJpdiI6IldDRWFseGRtQ3FCbHY1dFNVb1RzdEE9PSIsInZhbHVlIjoiUjJDUkFzWmhVYzZLYzhibFl1OHp4UHNEdWpYYWUyK0pLakVibkJ4UTRLaFNlOWlaNVBqNUt1c2tIWVBWQkRWM0daT3F5Nk44aVdGWmNSWVwvMFFvK2tBPT0iLCJtYWMiOiI0OGYzMWI0ZjI1NDNhN2EwZmU3OWI0ZDRiMmQxZDdlNDdmNmU0YjEyMTI0MDY4NWUzYmNlOWIwYjJkYTM1ODg0In0%3D"
+    },
+    "content_length": 3614,
+    "response_time": 1.470909
+  },
+  "javascript_analysis": {},
+  "form_analysis": {
+    "forms": [
+      {
+        "action": "http://vssapp.teca.vn:8088/login",
+        "method": "POST",
+        "inputs": [
+          {
+            "name": "_token",
+            "type": "hidden",
+            "value": "XXKaVIHgUpqnf2eZmIKGFq6WIg8leNFduK2w3MLs",
+            "required": false,
+            "id": null
+          },
+          {
+            "name": "_token",
+            "type": "hidden",
+            "value": "XXKaVIHgUpqnf2eZmIKGFq6WIg8leNFduK2w3MLs",
+            "required": false,
+            "id": null
+          },
+          {
+            "name": "username",
+            "type": "text",
+            "value": null,
+            "required": true,
+            "id": "username"
+          },
+          {
+            "name": "password",
+            "type": "password",
+            "value": null,
+            "required": true,
+            "id": "password"
+          }
+        ]
+      }
+    ],
+    "javascript_files": [
+      "http://vssapp.teca.vn:8088/js/bootstrap.min.js",
+      "http://vssapp.teca.vn:8088/js/jquery-3.1.1.min.js"
+    ],
+    "css_files": [
+      "https://fonts.googleapis.com/css?family=Raleway:300,400,600",
+      "http://vssapp.teca.vn:8088/css/style.css",
+      "https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css",
+      "http://vssapp.teca.vn:8088/bootstrap/css/bootstrap.min.css"
+    ],
+    "links": [
+      {
+        "url": "http://vssapp.teca.vn:8088/",
+        "text": ""
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/",
+        "text": ""
+      }
+    ],
+    "title": "Đăng nhập"
+  },
+  "api_discovery": {
+    "discovered_endpoints": [],
+    "js_file_analysis": {
+      "http://vssapp.teca.vn:8088/js/bootstrap.min.js": {
+        "status": "success",
+        "size": 37045,
+        "endpoints_found": 0
+      },
+      "http://vssapp.teca.vn:8088/js/jquery-3.1.1.min.js": {
+        "status": "success",
+        "size": 86709,
+        "endpoints_found": 0
+      }
+    }
+  },
+  "session_management": {
+    "login_form_found": true,
+    "login_action": "http://vssapp.teca.vn:8088/login",
+    "login_method": "POST",
+    "csrf_tokens": [
+      {
+        "name": "_token",
+        "type": "hidden",
+        "value": "XXKaVIHgUpqnf2eZmIKGFq6WIg8leNFduK2w3MLs",
+        "required": false,
+        "id": null
+      },
+      {
+        "name": "_token",
+        "type": "hidden",
+        "value": "XXKaVIHgUpqnf2eZmIKGFq6WIg8leNFduK2w3MLs",
+        "required": false,
+        "id": null
+      }
+    ],
+    "required_fields": [
+      {
+        "name": "username",
+        "type": "text",
+        "value": null,
+        "required": true,
+        "id": "username"
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "value": null,
+        "required": true,
+        "id": "password"
+      }
+    ],
+    "authentication_flow": "form_based"
+  }
+}

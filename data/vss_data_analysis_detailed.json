@@ -1,0 +1,419 @@
+{
+  "data_structure": {
+    "vss_collection_results_20250912_131954.json": {
+      "file_name": "vss_collection_results_20250912_131954.json",
+      "data_type": "<class 'dict'>",
+      "main_keys": [
+        "session_info",
+        "provinces",
+        "summary"
+      ],
+      "size_info": {
+        "session_info": {
+          "type": "<class 'dict'>",
+          "size": 3
+        },
+        "provinces": {
+          "type": "<class 'dict'>",
+          "size": 3
+        },
+        "summary": {
+          "type": "<class 'dict'>",
+          "size": 7
+        }
+      },
+      "content_preview": {
+        "session_info": "dict with 3 items",
+        "provinces": "dict with 3 items",
+        "summary": "dict with 7 items"
+      }
+    },
+    "intermediate_results_2.json": {
+      "file_name": "intermediate_results_2.json",
+      "data_type": "<class 'dict'>",
+      "main_keys": [
+        "session_info",
+        "provinces",
+        "summary"
+      ],
+      "size_info": {
+        "session_info": {
+          "type": "<class 'dict'>",
+          "size": 3
+        },
+        "provinces": {
+          "type": "<class 'dict'>",
+          "size": 2
+        },
+        "summary": {
+          "type": "<class 'dict'>",
+          "size": 0
+        }
+      },
+      "content_preview": {
+        "session_info": "dict with 3 items",
+        "provinces": "dict with 2 items",
+        "summary": "dict with 0 items"
+      }
+    },
+    "simple_test_results.json": {
+      "file_name": "simple_test_results.json",
+      "data_type": "<class 'dict'>",
+      "main_keys": [
+        "timestamp",
+        "endpoints_tested",
+        "successful_requests",
+        "failed_requests",
+        "sample_data"
+      ],
+      "size_info": {
+        "timestamp": {
+          "type": "<class 'str'>",
+          "size": 26
+        },
+        "endpoints_tested": {
+          "type": "<class 'list'>",
+          "size": 4
+        },
+        "successful_requests": {
+          "type": "<class 'int'>",
+          "size": "N/A"
+        },
+        "failed_requests": {
+          "type": "<class 'int'>",
+          "size": "N/A"
+        },
+        "sample_data": {
+          "type": "<class 'dict'>",
+          "size": 1
+        }
+      },
+      "content_preview": {
+        "timestamp": "2025-09-12T13:18:19.102531",
+        "endpoints_tested": "list with 4 items",
+        "successful_requests": "1",
+        "failed_requests": "3",
+        "sample_data": "dict with 1 items"
+      }
+    },
+    "extracted_quick_analysis_20250912_121220.json": {
+      "file_name": "extracted_quick_analysis_20250912_121220.json",
+      "data_type": "<class 'dict'>",
+      "main_keys": [
+        "total_tests",
+        "accessible",
+        "protected",
+        "not_found",
+        "server_errors",
+        "interesting",
+        "status_distribution"
+      ],
+      "size_info": {
+        "total_tests": {
+          "type": "<class 'int'>",
+          "size": "N/A"
+        },
+        "accessible": {
+          "type": "<class 'list'>",
+          "size": 5
+        },
+        "protected": {
+          "type": "<class 'list'>",
+          "size": 0
+        },
+        "not_found": {
+          "type": "<class 'list'>",
+          "size": 22
+        },
+        "server_errors": {
+          "type": "<class 'list'>",
+          "size": 1
+        },
+        "interesting": {
+          "type": "<class 'list'>",
+          "size": 1
+        },
+        "status_distribution": {
+          "type": "<class 'dict'>",
+          "size": 3
+        }
+      },
+      "content_preview": {
+        "total_tests": "28",
+        "accessible": "list with 5 items",
+        "protected": "list with 0 items",
+        "not_found": "list with 22 items",
+        "server_errors": "list with 1 items",
+        "interesting": "list with 1 items",
+        "status_distribution": "dict with 3 items"
+      }
+    },
+    "extracted_quick_test_results_20250912_121220.json": {
+      "file_name": "extracted_quick_test_results_20250912_121220.json",
+      "data_type": "<class 'list'>",
+      "main_keys": [],
+      "size_info": {},
+      "content_preview": {}
+    }
+  },
+  "http_responses": {
+    "status_codes": {
+      "200": 5,
+      "404": 20
+    },
+    "content_types": {
+      "text/html; charset=UTF-8": 25
+    },
+    "successful_endpoints": [
+      {
+        "url": "http://vssapp.teca.vn:8088/",
+        "province": "Hà Nội",
+        "status_code": 200,
+        "success": true
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/",
+        "province": "Hà Nội",
+        "status_code": 200,
+        "success": true
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/",
+        "province": "Hải Phòng",
+        "status_code": 200,
+        "success": true
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/",
+        "province": "Hải Phòng",
+        "status_code": 200,
+        "success": true
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/",
+        "province": "Đà Nẵng",
+        "status_code": 200,
+        "success": true
+      }
+    ],
+    "failed_endpoints": [
+      {
+        "url": "http://vssapp.teca.vn:8088/api/province/001",
+        "province": "Hà Nội",
+        "status_code": 404,
+        "success": false
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/data/province/001",
+        "province": "Hà Nội",
+        "status_code": 404,
+        "success": false
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/info/001",
+        "province": "Hà Nội",
+        "status_code": 404,
+        "success": false
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/search?province=001",
+        "province": "Hà Nội",
+        "status_code": 404,
+        "success": false
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/api/province/001",
+        "province": "Hà Nội",
+        "status_code": 404,
+        "success": false
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/data/province/001",
+        "province": "Hà Nội",
+        "status_code": 404,
+        "success": false
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/info/001",
+        "province": "Hà Nội",
+        "status_code": 404,
+        "success": false
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/search?province=001",
+        "province": "Hà Nội",
+        "status_code": 404,
+        "success": false
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/api/province/031",
+        "province": "Hải Phòng",
+        "status_code": 404,
+        "success": false
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/data/province/031",
+        "province": "Hải Phòng",
+        "status_code": 404,
+        "success": false
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/info/031",
+        "province": "Hải Phòng",
+        "status_code": 404,
+        "success": false
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/search?province=031",
+        "province": "Hải Phòng",
+        "status_code": 404,
+        "success": false
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/api/province/031",
+        "province": "Hải Phòng",
+        "status_code": 404,
+        "success": false
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/data/province/031",
+        "province": "Hải Phòng",
+        "status_code": 404,
+        "success": false
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/info/031",
+        "province": "Hải Phòng",
+        "status_code": 404,
+        "success": false
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/search?province=031",
+        "province": "Hải Phòng",
+        "status_code": 404,
+        "success": false
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/api/province/048",
+        "province": "Đà Nẵng",
+        "status_code": 404,
+        "success": false
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/data/province/048",
+        "province": "Đà Nẵng",
+        "status_code": 404,
+        "success": false
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/info/048",
+        "province": "Đà Nẵng",
+        "status_code": 404,
+        "success": false
+      },
+      {
+        "url": "http://vssapp.teca.vn:8088/search?province=048",
+        "province": "Đà Nẵng",
+        "status_code": 404,
+        "success": false
+      }
+    ],
+    "html_content_analysis": {
+      "http://vssapp.teca.vn:8088/": {
+        "title": "Đăng nhập",
+        "forms": [
+          {
+            "method": "POST",
+            "action": "http://vssapp.teca.vn:8088/login",
+            "inputs": [
+              {
+                "name": "_token",
+                "type": "hidden",
+                "required": false
+              },
+              {
+                "name": "_token",
+                "type": "hidden",
+                "required": false
+              },
+              {
+                "name": "username",
+                "type": "text",
+                "required": true
+              },
+              {
+                "name": "password",
+                "type": "password",
+                "required": true
+              }
+            ]
+          }
+        ],
+        "links": [
+          "/",
+          "/"
+        ],
+        "scripts": [
+          "http://vssapp.teca.vn:8088/js/bootstrap.min.js",
+          "http://vssapp.teca.vn:8088/js/jquery-3.1.1.min.js"
+        ],
+        "meta_info": {
+          "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no"
+        },
+        "text_content_summary": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nĐăng nhập\n\n\n\n\n\n\n\n\n\n\nHệ thống quản trị Ứng dụng BHXH trên Mobile\n\n\n\n\n\nĐăng nhập\n\n\n\n\nTên đăng nhập\n\n\n\n\n\nMật khẩu\n\n\n\n\n\n\n\n\n                            Đăng nhập\n                        \n\n\n\n\n\n\n\n\n"
+      }
+    },
+    "server_info": {
+      "Apache": 25
+    }
+  },
+  "statistics": {
+    "total_data_files": 5,
+    "total_provinces_analyzed": 3,
+    "total_http_requests": 25,
+    "successful_requests": 5,
+    "failed_requests": 20,
+    "provinces_by_region": {
+      "north": 2,
+      "central": 1
+    },
+    "collection_timerange": {
+      "start": "2025-09-12T13:19:24.611149",
+      "end": "2025-09-12T13:19:45.201410"
+    },
+    "endpoints_summary": {},
+    "data_quality_score": 20.0
+  },
+  "province_summary_table": [
+    {
+      "Mã tỉnh": "001",
+      "Tên tỉnh": "Hà Nội",
+      "Miền": "north",
+      "Tổng số requests": 10,
+      "Thành công": 2,
+      "Thất bại": 8,
+      "Tỷ lệ thành công (%)": 20.0,
+      "Lần thu thập cuối": "2025-09-12T13:19:24.611149"
+    },
+    {
+      "Mã tỉnh": "031",
+      "Tên tỉnh": "Hải Phòng",
+      "Miền": "north",
+      "Tổng số requests": 10,
+      "Thành công": 2,
+      "Thất bại": 8,
+      "Tỷ lệ thành công (%)": 20.0,
+      "Lần thu thập cuối": "2025-09-12T13:19:34.283576"
+    },
+    {
+      "Mã tỉnh": "048",
+      "Tên tỉnh": "Đà Nẵng",
+      "Miền": "central",
+      "Tổng số requests": 5,
+      "Thành công": 1,
+      "Thất bại": 4,
+      "Tỷ lệ thành công (%)": 20.0,
+      "Lần thu thập cuối": "2025-09-12T13:19:45.201410"
+    }
+  ]
+}

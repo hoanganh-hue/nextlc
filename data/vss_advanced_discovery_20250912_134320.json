@@ -1,0 +1,389 @@
+{
+  "timestamp": "20250912_134320",
+  "base_url": "http://vssapp.teca.vn:8088",
+  "proxy_config": {
+    "host": "ip.mproxy.vn",
+    "port": 12301,
+    "username": "beba111"
+  },
+  "discovered_endpoints": [
+    {
+      "url": "http://vssapp.teca.vn:8088/",
+      "type": "link",
+      "text": ""
+    },
+    {
+      "url": "http://vssapp.teca.vn:8088/",
+      "type": "link",
+      "text": ""
+    },
+    {
+      "url": "http://vssapp.teca.vn:8088/login",
+      "type": "discovered",
+      "status_code": 200
+    },
+    {
+      "url": "http://vssapp.teca.vn:8088/logout",
+      "type": "discovered",
+      "status_code": 302
+    },
+    {
+      "url": "http://vssapp.teca.vn:8088/uploads",
+      "type": "discovered",
+      "status_code": 301
+    }
+  ],
+  "javascript_analysis": {
+    "http://vssapp.teca.vn:8088/js/bootstrap.min.js": {
+      "apis_found": [],
+      "content_size": 37045
+    },
+    "http://vssapp.teca.vn:8088/js/jquery-3.1.1.min.js": {
+      "apis_found": [],
+      "content_size": 86709
+    }
+  },
+  "form_analysis": {
+    "http://vssapp.teca.vn:8088/login": {
+      "action": "http://vssapp.teca.vn:8088/login",
+      "method": "POST",
+      "fields": [
+        {
+          "name": "_token",
+          "type": "hidden",
+          "value": "Wl8yZ3xJcekpoSyExVDNkNAKkm2zHHK9a0DQMr7i",
+          "required": false
+        },
+        {
+          "name": "_token",
+          "type": "hidden",
+          "value": "Wl8yZ3xJcekpoSyExVDNkNAKkm2zHHK9a0DQMr7i",
+          "required": false
+        },
+        {
+          "name": "username",
+          "type": "text",
+          "value": "",
+          "required": true
+        },
+        {
+          "name": "password",
+          "type": "password",
+          "value": "",
+          "required": true
+        }
+      ]
+    }
+  },
+  "authentication_analysis": {
+    "http://vssapp.teca.vn:8088/login": {
+      "method": "POST",
+      "csrf_token": "Wl8yZ3xJcekpoSyExVDNkNAKkm2zHHK9a0DQMr7i",
+      "username_field": "username",
+      "password_field": "password",
+      "requires_csrf": true,
+      "all_fields": [
+        {
+          "name": "_token",
+          "type": "hidden",
+          "value": "Wl8yZ3xJcekpoSyExVDNkNAKkm2zHHK9a0DQMr7i",
+          "required": false
+        },
+        {
+          "name": "_token",
+          "type": "hidden",
+          "value": "Wl8yZ3xJcekpoSyExVDNkNAKkm2zHHK9a0DQMr7i",
+          "required": false
+        },
+        {
+          "name": "username",
+          "type": "text",
+          "value": "",
+          "required": true
+        },
+        {
+          "name": "password",
+          "type": "password",
+          "value": "",
+          "required": true
+        }
+      ]
+    }
+  },
+  "province_expansion_strategy": {
+    "total_provinces": 63,
+    "provinces": {
+      "001": {
+        "name": "Hà Nội",
+        "region": "north"
+      },
+      "002": {
+        "name": "Hà Giang",
+        "region": "north"
+      },
+      "004": {
+        "name": "Cao Bằng",
+        "region": "north"
+      },
+      "006": {
+        "name": "Bắc Kạn",
+        "region": "north"
+      },
+      "008": {
+        "name": "Tuyên Quang",
+        "region": "north"
+      },
+      "010": {
+        "name": "Lào Cai",
+        "region": "north"
+      },
+      "011": {
+        "name": "Điện Biên",
+        "region": "north"
+      },
+      "012": {
+        "name": "Lai Châu",
+        "region": "north"
+      },
+      "014": {
+        "name": "Sơn La",
+        "region": "north"
+      },
+      "015": {
+        "name": "Yên Bái",
+        "region": "north"
+      },
+      "017": {
+        "name": "Hoà Bình",
+        "region": "north"
+      },
+      "019": {
+        "name": "Thái Nguyên",
+        "region": "north"
+      },
+      "020": {
+        "name": "Lạng Sơn",
+        "region": "north"
+      },
+      "022": {
+        "name": "Quảng Ninh",
+        "region": "north"
+      },
+      "024": {
+        "name": "Bắc Giang",
+        "region": "north"
+      },
+      "025": {
+        "name": "Phú Thọ",
+        "region": "north"
+      },
+      "026": {
+        "name": "Vĩnh Phúc",
+        "region": "north"
+      },
+      "027": {
+        "name": "Bắc Ninh",
+        "region": "north"
+      },
+      "030": {
+        "name": "Hải Dương",
+        "region": "north"
+      },
+      "031": {
+        "name": "Hải Phòng",
+        "region": "north"
+      },
+      "033": {
+        "name": "Hưng Yên",
+        "region": "north"
+      },
+      "034": {
+        "name": "Thái Bình",
+        "region": "north"
+      },
+      "035": {
+        "name": "Hà Nam",
+        "region": "north"
+      },
+      "036": {
+        "name": "Nam Định",
+        "region": "north"
+      },
+      "037": {
+        "name": "Ninh Bình",
+        "region": "north"
+      },
+      "038": {
+        "name": "Thanh Hóa",
+        "region": "central"
+      },
+      "040": {
+        "name": "Nghệ An",
+        "region": "central"
+      },
+      "042": {
+        "name": "Hà Tĩnh",
+        "region": "central"
+      },
+      "044": {
+        "name": "Quảng Bình",
+        "region": "central"
+      },
+      "045": {
+        "name": "Quảng Trị",
+        "region": "central"
+      },
+      "046": {
+        "name": "Thừa Thiên Huế",
+        "region": "central"
+      },
+      "048": {
+        "name": "Đà Nẵng",
+        "region": "central"
+      },
+      "049": {
+        "name": "Quảng Nam",
+        "region": "central"
+      },
+      "051": {
+        "name": "Quảng Ngãi",
+        "region": "central"
+      },
+      "052": {
+        "name": "Bình Định",
+        "region": "central"
+      },
+      "054": {
+        "name": "Phú Yên",
+        "region": "central"
+      },
+      "056": {
+        "name": "Khánh Hòa",
+        "region": "central"
+      },
+      "058": {
+        "name": "Ninh Thuận",
+        "region": "central"
+      },
+      "060": {
+        "name": "Bình Thuận",
+        "region": "central"
+      },
+      "062": {
+        "name": "Kon Tum",
+        "region": "central"
+      },
+      "064": {
+        "name": "Gia Lai",
+        "region": "central"
+      },
+      "066": {
+        "name": "Đắk Lắk",
+        "region": "central"
+      },
+      "067": {
+        "name": "Đắk Nông",
+        "region": "central"
+      },
+      "068": {
+        "name": "Lâm Đồng",
+        "region": "central"
+      },
+      "070": {
+        "name": "Bình Phước",
+        "region": "south"
+      },
+      "072": {
+        "name": "Tây Ninh",
+        "region": "south"
+      },
+      "074": {
+        "name": "Bình Dương",
+        "region": "south"
+      },
+      "075": {
+        "name": "Đồng Nai",
+        "region": "south"
+      },
+      "077": {
+        "name": "Bà Rịa - Vũng Tàu",
+        "region": "south"
+      },
+      "079": {
+        "name": "Hồ Chí Minh",
+        "region": "south"
+      },
+      "080": {
+        "name": "Long An",
+        "region": "south"
+      },
+      "082": {
+        "name": "Tiền Giang",
+        "region": "south"
+      },
+      "083": {
+        "name": "Bến Tre",
+        "region": "south"
+      },
+      "084": {
+        "name": "Trà Vinh",
+        "region": "south"
+      },
+      "086": {
+        "name": "Vĩnh Long",
+        "region": "south"
+      },
+      "087": {
+        "name": "Đồng Tháp",
+        "region": "south"
+      },
+      "089": {
+        "name": "An Giang",
+        "region": "south"
+      },
+      "091": {
+        "name": "Kiên Giang",
+        "region": "south"
+      },
+      "092": {
+        "name": "Cần Thơ",
+        "region": "south"
+      },
+      "093": {
+        "name": "Hậu Giang",
+        "region": "south"
+      },
+      "094": {
+        "name": "Sóc Trăng",
+        "region": "south"
+      },
+      "095": {
+        "name": "Bạc Liêu",
+        "region": "south"
+      },
+      "096": {
+        "name": "Cà Mau",
+        "region": "south"
+      }
+    },
+    "batch_strategy": {
+      "batch_size": 10,
+      "concurrent_requests": 5,
+      "delay_between_batches": 30,
+      "retry_failed": true,
+      "max_retries": 3
+    },
+    "priority_order": [
+      "north",
+      "central",
+      "south"
+    ],
+    "expected_endpoints": [
+      "http://vssapp.teca.vn:8088/api/province/{province_code}",
+      "http://vssapp.teca.vn:8088/data/province/{province_code}",
+      "http://vssapp.teca.vn:8088/info/{province_code}",
+      "http://vssapp.teca.vn:8088/search?province={province_code}",
+      "http://vssapp.teca.vn:8088/lookup/{province_code}"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "timestamp": "2025-09-12T02:33:15.764Z",
+  "apiKey": "AIzaSyB77JtJ_MOdCOEhF9ZYk7p0Jrzq8mozM5g",
+  "domains": [
+    "https://baohiemxahoi.gov.vn/tin-tuc-app/Pages/default.aspx",
+    "http://vssapp.teca.vn:8088/",
+    "https://bot.vss.gov.vn/",
+    "http://222.252.27.89:1111/"
+  ],
+  "endpoints": [
+    "/user/avata?id=50a012380e72b6337a72f51a7c9136a9"
+  ],
+  "results": [
+    {
+      "domain": "https://baohiemxahoi.gov.vn/tin-tuc-app/Pages/default.aspx",
+      "status": 200,
+      "accessible": true,
+      "contentType": "text/html; charset=utf-8",
+      "contentLength": 49903,
+      "sample": "\r\n<!DOCTYPE html >\r\n<html lang=\"en\" dir=\"ltr\">\r\n    <head><meta http-equiv=\"X-UA-Compatible\" content=\"IE=10\" /><meta name=\"GENERATOR\" content=\"Microsoft SharePoint\" /><meta http-equiv=\"Content-type\" c"
+    },
+    {
+      "domain": "http://vssapp.teca.vn:8088/",
+      "accessible": false,
+      "error": "timeout of 10000ms exceeded",
+      "code": "ECONNABORTED"
+    },
+    {
+      "domain": "https://bot.vss.gov.vn/",
+      "accessible": false,
+      "error": "read ECONNRESET",
+      "code": "ECONNRESET"
+    },
+    {
+      "domain": "http://222.252.27.89:1111/",
+      "accessible": false,
+      "error": "timeout of 10000ms exceeded",
+      "code": "ECONNABORTED"
+    }
+  ]
+}

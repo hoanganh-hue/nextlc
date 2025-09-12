@@ -1,0 +1,64 @@
+2025-09-12 14:57:55,764 - __main__ - INFO - ================================================================================
+2025-09-12 14:57:55,764 - __main__ - INFO - 🚀 KHỞI ĐỘNG VSS BHXH DATA COLLECTOR
+2025-09-12 14:57:55,764 - __main__ - INFO - ================================================================================
+2025-09-12 14:57:55,764 - __main__ - INFO - 🔧 CẤU HÌNH THU THẬP:
+2025-09-12 14:57:55,764 - __main__ - INFO -    - Tỉnh thành: Hà Nội
+2025-09-12 14:57:55,764 - __main__ - INFO -    - Headless mode: True
+2025-09-12 14:57:55,764 - __main__ - INFO -    - Sử dụng proxy: True
+2025-09-12 14:57:55,764 - __main__ - INFO -    - Thư mục output: /workspace/data
+2025-09-12 14:57:55,764 - __main__ - INFO -    - Max records: 3
+2025-09-12 14:57:55,764 - __main__ - INFO - 📍 Thông tin tỉnh: Hà Nội (Mã: 01)
+2025-09-12 14:57:55,764 - __main__ - INFO - 🔄 Khởi tạo VSS Data Collector...
+2025-09-12 14:57:55,806 - vss_bhxh_collector - INFO - Khởi tạo VSS Data Collector
+2025-09-12 14:57:55,806 - vss_bhxh_collector - INFO - Khởi tạo VSS Data Collector
+2025-09-12 14:57:55,806 - __main__ - INFO - 🔍 Kiểm tra kết nối VSS...
+2025-09-12 14:57:55,806 - vss_authenticator - INFO - Testing kết nối đến VSS...
+2025-09-12 14:57:55,806 - vss_authenticator - INFO - Testing kết nối đến VSS...
+2025-09-12 14:57:56,268 - vss_authenticator - ERROR - Lỗi test kết nối: HTTPSConnectionPool(host='baohiemxahoi.gov.vn', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 407 Proxy Authentication Required')))
+2025-09-12 14:57:56,268 - vss_authenticator - ERROR - Lỗi test kết nối: HTTPSConnectionPool(host='baohiemxahoi.gov.vn', port=443): Max retries exceeded with url: / (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 407 Proxy Authentication Required')))
+2025-09-12 14:57:56,268 - __main__ - ERROR - ❌ Không thể kết nối đến VSS
+2025-09-12 14:57:56,268 - vss_bhxh_collector - INFO - Đã đóng VSS Data Collector
+2025-09-12 14:57:56,268 - vss_bhxh_collector - INFO - Đã đóng VSS Data Collector
+2025-09-12 14:58:18,794 - __main__ - INFO - ================================================================================
+2025-09-12 14:58:18,794 - __main__ - INFO - 🚀 KHỞI ĐỘNG VSS BHXH DATA COLLECTOR
+2025-09-12 14:58:18,794 - __main__ - INFO - ================================================================================
+2025-09-12 14:58:18,794 - __main__ - INFO - 🔧 CẤU HÌNH THU THẬP:
+2025-09-12 14:58:18,794 - __main__ - INFO -    - Tỉnh thành: Hà Nội
+2025-09-12 14:58:18,794 - __main__ - INFO -    - Headless mode: True
+2025-09-12 14:58:18,794 - __main__ - INFO -    - Sử dụng proxy: False
+2025-09-12 14:58:18,794 - __main__ - INFO -    - Thư mục output: /workspace/data
+2025-09-12 14:58:18,794 - __main__ - INFO -    - Max records: 3
+2025-09-12 14:58:18,795 - __main__ - INFO - 📍 Thông tin tỉnh: Hà Nội (Mã: 01)
+2025-09-12 14:58:18,795 - __main__ - INFO - 🔄 Khởi tạo VSS Data Collector...
+2025-09-12 14:58:18,836 - vss_bhxh_collector - INFO - Khởi tạo VSS Data Collector
+2025-09-12 14:58:18,836 - vss_bhxh_collector - INFO - Khởi tạo VSS Data Collector
+2025-09-12 14:58:18,836 - __main__ - INFO - 🔍 Kiểm tra kết nối VSS...
+2025-09-12 14:58:18,836 - vss_authenticator - INFO - Testing kết nối đến VSS...
+2025-09-12 14:58:18,836 - vss_authenticator - INFO - Testing kết nối đến VSS...
+2025-09-12 14:58:20,713 - vss_authenticator - INFO - Test kết nối VSS thành công
+2025-09-12 14:58:20,713 - vss_authenticator - INFO - Test kết nối VSS thành công
+2025-09-12 14:58:20,713 - __main__ - INFO - ✅ Kết nối VSS thành công
+2025-09-12 14:58:20,714 - __main__ - INFO - 📝 Tạo sample queries cho testing...
+2025-09-12 14:58:20,714 - __main__ - INFO - 🚀 Bắt đầu thu thập dữ liệu...
+2025-09-12 14:58:20,714 - vss_bhxh_collector - INFO - Bắt đầu thu thập dữ liệu cho tỉnh: Hà Nội
+2025-09-12 14:58:20,714 - vss_bhxh_collector - INFO - Bắt đầu thu thập dữ liệu cho tỉnh: Hà Nội
+2025-09-12 14:58:20,714 - vss_authenticator - INFO - Bắt đầu quá trình xác thực...
+2025-09-12 14:58:20,714 - vss_authenticator - INFO - Bắt đầu quá trình xác thực...
+2025-09-12 14:58:20,714 - vss_authenticator - INFO - Bắt đầu kết nối đến VSS...
+2025-09-12 14:58:20,714 - vss_authenticator - INFO - Bắt đầu kết nối đến VSS...
+2025-09-12 14:58:20,719 - vss_authenticator - INFO - Đã setup session với User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537...
+2025-09-12 14:58:20,719 - vss_authenticator - INFO - Đã setup session với User-Agent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537...
+2025-09-12 14:58:21,746 - vss_authenticator - ERROR - Kết nối VSS thất bại - Status: 404
+2025-09-12 14:58:21,746 - vss_authenticator - ERROR - Kết nối VSS thất bại - Status: 404
+2025-09-12 14:58:21,746 - vss_authenticator - INFO - Bắt đầu kết nối VSS bằng browser...
+2025-09-12 14:58:21,746 - vss_authenticator - INFO - Bắt đầu kết nối VSS bằng browser...
+2025-09-12 14:58:21,950 - undetected_chromedriver.patcher - INFO - patching driver executable /home/minimax/.local/share/undetected_chromedriver/undetected_chromedriver
+2025-09-12 14:58:21,981 - vss_authenticator - ERROR - Lỗi khởi tạo Chrome driver: Binary Location Must be a String
+2025-09-12 14:58:21,981 - vss_authenticator - ERROR - Lỗi khởi tạo Chrome driver: Binary Location Must be a String
+2025-09-12 14:58:21,982 - vss_bhxh_collector - ERROR - Không thể xác thực với VSS
+2025-09-12 14:58:21,982 - vss_bhxh_collector - ERROR - Không thể xác thực với VSS
+2025-09-12 14:58:21,982 - __main__ - ERROR - ❌ Thu thập dữ liệu thất bại
+2025-09-12 14:58:21,983 - vss_authenticator - INFO - Đã đóng session
+2025-09-12 14:58:21,983 - vss_authenticator - INFO - Đã đóng session
+2025-09-12 14:58:21,983 - vss_bhxh_collector - INFO - Đã đóng VSS Data Collector
+2025-09-12 14:58:21,983 - vss_bhxh_collector - INFO - Đã đóng VSS Data Collector

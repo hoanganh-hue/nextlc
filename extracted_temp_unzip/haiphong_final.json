@@ -1,0 +1,139 @@
+{
+  "provinceCode": "03100",
+  "provinceName": "TP Hải Phòng",
+  "agencies": [
+    {
+      "value": "03108",
+      "name": "Bảo hiểm Xã hội huyện An Dương"
+    },
+    {
+      "value": "03109",
+      "name": "Bảo hiểm Xã hội huyện An Lão"
+    },
+    {
+      "value": "03114",
+      "name": "Bảo hiểm Xã hội huyện Bạch Long Vĩ"
+    },
+    {
+      "value": "03113",
+      "name": "Bảo hiểm Xã hội huyện Cát Hải"
+    },
+    {
+      "value": "03110",
+      "name": "Bảo hiểm Xã hội huyện Kiến Thuỵ"
+    },
+    {
+      "value": "03107",
+      "name": "Bảo hiểm Xã hội huyện Thuỷ Nguyên"
+    },
+    {
+      "value": "03111",
+      "name": "Bảo hiểm Xã hội huyện Tiên Lãng"
+    },
+    {
+      "value": "03112",
+      "name": "Bảo hiểm Xã hội huyện Vĩnh Bảo"
+    },
+    {
+      "value": "03106",
+      "name": "Bảo hiểm Xã hội quận Đồ Sơn"
+    },
+    {
+      "value": "03115",
+      "name": "Bảo hiểm Xã hội quận Dương Kinh"
+    },
+    {
+      "value": "03104",
+      "name": "Bảo hiểm Xã hội quận Hải An"
+    },
+    {
+      "value": "03101",
+      "name": "Bảo hiểm Xã hội quận Hồng Bàng"
+    },
+    {
+      "value": "03105",
+      "name": "Bảo hiểm Xã hội quận Kiến An"
+    },
+    {
+      "value": "03103",
+      "name": "Bảo hiểm Xã hội quận Lê Chân"
+    },
+    {
+      "value": "03102",
+      "name": "Bảo hiểm Xã hội quận Ngô Quyền"
+    },
+    {
+      "value": "03100",
+      "name": "VP Bảo hiểm Xã hội TP Hải Phòng"
+    },
+    {
+      "value": "\"\"",
+      "name": "-Chọn cơ quan BHXH-"
+    },
+    {
+      "value": "\"03108\"",
+      "name": "Bảo hiểm Xã hội huyện An Dương"
+    },
+    {
+      "value": "\"03109\"",
+      "name": "Bảo hiểm Xã hội huyện An Lão"
+    },
+    {
+      "value": "\"03114\"",
+      "name": "Bảo hiểm Xã hội huyện Bạch Long Vĩ"
+    },
+    {
+      "value": "\"03113\"",
+      "name": "Bảo hiểm Xã hội huyện Cát Hải"
+    },
+    {
+      "value": "\"03110\"",
+      "name": "Bảo hiểm Xã hội huyện Kiến Thuỵ"
+    },
+    {
+      "value": "\"03107\"",
+      "name": "Bảo hiểm Xã hội huyện Thuỷ Nguyên"
+    },
+    {
+      "value": "\"03111\"",
+      "name": "Bảo hiểm Xã hội huyện Tiên Lãng"
+    },
+    {
+      "value": "\"03112\"",
+      "name": "Bảo hiểm Xã hội huyện Vĩnh Bảo"
+    },
+    {
+      "value": "\"03106\"",
+      "name": "Bảo hiểm Xã hội quận Đồ Sơn"
+    },
+    {
+      "value": "\"03115\"",
+      "name": "Bảo hiểm Xã hội quận Dương Kinh"
+    },
+    {
+      "value": "\"03104\"",
+      "name": "Bảo hiểm Xã hội quận Hải An"
+    },
+    {
+      "value": "\"03101\"",
+      "name": "Bảo hiểm Xã hội quận Hồng Bàng"
+    },
+    {
+      "value": "\"03105\"",
+      "name": "Bảo hiểm Xã hội quận Kiến An"
+    },
+    {
+      "value": "\"03103\"",
+      "name": "Bảo hiểm Xã hội quận Lê Chân"
+    },
+    {
+      "value": "\"03102\"",
+      "name": "Bảo hiểm Xã hội quận Ngô Quyền"
+    },
+    {
+      "value": "\"03100\"",
+      "name": "VP Bảo hiểm Xã hội TP Hải Phòng"
+    }
+  ],
+  "timestamp": "2025-09-12T02:30:59.382Z"
+}
