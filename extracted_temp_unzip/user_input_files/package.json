@@ -3,7 +3,7 @@
     "start": "node_modules/.bin/nodemon index.js"
   },
   "dependencies": {
-    "axios": "^1.6.8",
+    "axios": "^1.13.5",
     "cheerio": "^1.0.0-rc.12",
     "form-data": "^4.0.0",
     "nodemon": "^3.1.10",
